@@ -1,4 +1,4 @@
-# Slide
+# slide.windson.cc
 這就是我拿來放簡報的網站，利用 `slidev` 製成。
 
 ## 新增簡報
