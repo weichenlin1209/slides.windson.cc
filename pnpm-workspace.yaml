@@ -1,0 +1,17 @@
+packages:
+  - decks/*
+minimumReleaseAgeExclude:
+  - '@slidev/addon-drawing@53.5.1'
+  - '@slidev/addon-katex@53.5.1'
+  - '@slidev/addon-mermaid@53.5.1'
+  - '@slidev/addon-monaco@53.5.1'
+  - '@slidev/addon-plantuml@53.5.1'
+  - '@slidev/addon-pwa@53.5.1'
+  - '@slidev/addon-recording@53.5.1'
+  - '@slidev/addon-twoslash@53.5.1'
+  - '@slidev/addon-vueuse-motion@53.5.1'
+  - '@slidev/cli@53.5.1'
+  - '@slidev/client@53.5.1'
+  - '@slidev/export@53.5.1'
+  - '@slidev/parser@53.5.1'
+  - '@slidev/types@53.5.1'
